@@ -17,6 +17,8 @@ p {
     background-color: white;
     padding: 1rem;
     margin-bottom: 1rem;
+    border: 2px solid darkgreen;
+    width: 100%;
 }
 .crews-wrapper {
     background-color: lightgray;
@@ -26,4 +28,15 @@ p {
     background-color: white;
     padding: 1rem;
     margin-bottom: 1rem;
+    border: 2px solid darkgreen;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.crew-card h3 {
+    font-size: 1.5em;
+    margin-top: 0;
+}
+h2 {
+    font-size: 1.5em;
 }
