@@ -1,0 +1,29 @@
+h1 {
+    color: darkgreen;
+    text-align: center;
+    font-size: 2rem;
+}
+
+p {
+    color: gray;
+    text-align: center;
+    font-size: 1.2rem;
+}
+.summary-wrapper {
+    background-color: lightgray;
+    padding: 1rem;
+}
+.summary {
+    background-color: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+.crews-wrapper {
+    background-color: lightgray;
+    padding: 1rem;
+}
+.crew-card {
+    background-color: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
