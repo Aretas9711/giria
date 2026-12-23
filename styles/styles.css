@@ -18,6 +18,7 @@ p {
     padding: 1rem;
     margin-bottom: 1rem;
     border: 2px solid darkgreen;
+    box-sizing: border-box;
     width: 100%;
 }
 .crews-wrapper {
@@ -37,6 +38,7 @@ p {
     font-size: 1.5em;
     margin-top: 0;
 }
-h2 {
+.summary h2 {
     font-size: 1.5em;
+    margin-top: 0;
 }
