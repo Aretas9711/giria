@@ -42,3 +42,11 @@ p {
     font-size: 1.5em;
     margin-top: 0;
 }
+nav a {
+    display: inline-block;
+    width: 140px;
+    padding: 0.5rem;
+    background-color: lightgreen;
+    text-align: center;
+    box-sizing: border-box;
+}
